@@ -21,3 +21,6 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Large data files (served from public/data at runtime, not committed)
+/public/data/*.csv
